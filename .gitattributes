@@ -1,0 +1,2 @@
+# Matplotlib's generated vector paths contain harmless trailing whitespace.
+results/figures/*.svg -whitespace

@@ -1,0 +1,82 @@
+{
+  "source_url": "https://www.dropbox.com/scl/fi/1wfbjqm5mf6pq8mragyaj/TRJ-replication-files.zip?rlkey=mke8ynw3ob5ipvb262nevoir4&dl=1",
+  "author_page": "https://www.dmitrytaubinsky.com/",
+  "first_acquired_utc": "2026-12-03T14:50:20.656794+00:00",
+  "acquisition_time_note": "First download file modification time in this project; retained on reruns.",
+  "archive_sha256": "dcd1511c5aa4ec5bbd7007f55dfa45165fdb123309d73c559f77140ea3caf86a",
+  "archive_bytes": 1721165,
+  "files": {
+    "Data packet/Appendix E.1.do": {
+      "sha256": "d68385b2d5c2fa5bcfd65a9f03aa9b45af524b0c3148d5f04ff060896432127f",
+      "bytes": 317
+    },
+    "Data packet/Beliefs.do": {
+      "sha256": "8c430495e64b1b4faa8d8555f6fa97e960d76f0f71c5d3399aa2cee86028a786",
+      "bytes": 1455
+    },
+    "Data packet/Data with appends.dta": {
+      "sha256": "ab536251d05b4cd5ef11eb54920b159b93025209c166c3f49f4ec167441f1fdf",
+      "bytes": 14198584
+    },
+    "Data packet/Demand curves.do": {
+      "sha256": "f7ad6a4cb6fc278705b5798406aacf841782bf6909358678a0f9c2228309b6dc",
+      "bytes": 3312
+    },
+    "Data packet/Demographics appendix.do": {
+      "sha256": "9434ab1c7174201ba72735bfcb8b0e280d4d35da395e1c7f556532321cd711ff",
+      "bytes": 5472
+    },
+    "Data packet/Demographics.do": {
+      "sha256": "9c92494b3a81d4871dcaf32c6a6520dcd7c7cbfeb394adaadaa0f4c6c64b1746",
+      "bytes": 4063
+    },
+    "Data packet/Final product list.xlsx": {
+      "sha256": "27282fdcf9d3754449a94fe96803e03e210ad9e2fdc9b8f950d8d3b3ec1b4ac9",
+      "bytes": 58051
+    },
+    "Data packet/Marginal theta.do": {
+      "sha256": "e0ed1a88702c1cf393491ea2e90eeb8083b1535f4c89a62e58380be7f998f564",
+      "bytes": 3098
+    },
+    "Data packet/Order effects.do": {
+      "sha256": "a69809f070f70fb3881e1893044344fecf4445e5588259b9bf875fbea9394525",
+      "bytes": 602
+    },
+    "Data packet/Prod prices IV .do": {
+      "sha256": "8aa5b793aaeaaf680d78c2503d957ea42e7ad930b50548400b6027ede005d806",
+      "bytes": 2985
+    },
+    "Data packet/Readme file.rtf": {
+      "sha256": "eea409feeb436a53a5c5823ceaac2137cf0a470d7ad50a767890e3449bb4bcd8",
+      "bytes": 2172
+    },
+    "Data packet/Theta estimation excluding subjects failing BDM Qs.do": {
+      "sha256": "6b8745848e3264ade13ca1f187d6e39a1f4db0ca06cdd6eeb00ddac7a296c8d1",
+      "bytes": 3890
+    },
+    "Data packet/Theta estimation using OLS.do": {
+      "sha256": "3dd8e6b1375b232123ea0cf5847b9c1e2883222c9580ebf38728b647df96837c",
+      "bytes": 4475
+    },
+    "Data packet/Theta estimation with primary sample.do": {
+      "sha256": "6dcec669844bd6c98c50486d1717b0175c0e0fe437211d38b388ca46ac516f36",
+      "bytes": 4046
+    },
+    "Data packet/Theta estimation without exclusions.do": {
+      "sha256": "259dc5cc0e74df65bd1ad1dc60b8e0974ba69c0a71f725ddedb673db0dae5fde",
+      "bytes": 6582
+    },
+    "Data packet/Variance estimation.do": {
+      "sha256": "cd277b5f1ea11e256a4d629039f57286b90fc1c68f91a274e65fdc2f9ed77abf",
+      "bytes": 5215
+    },
+    "Data packet/Worst case bounds.do": {
+      "sha256": "1f5364919cb427a5c01451d3e7c89734c30ec4d1e196b69471a2bd2dc4ba70a5",
+      "bytes": 1768
+    },
+    "Data packet/variables legend.rtf": {
+      "sha256": "17e3f9543f7f97c955adfebb23c38cac35785010218897426d47fc8816f775ff",
+      "bytes": 3847
+    }
+  }
+}

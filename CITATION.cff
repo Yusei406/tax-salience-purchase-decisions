@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite this replication project and the original study by Taubinsky and Rees-Jones (2018)."
+title: "Tax Salience and Purchase Decisions: Python Replication and Sensitivity Analysis"
+authors:
+  - name: "tax-salience-purchase-decisions contributors"
+version: 0.1.0
+date-released: 2026-12-04
+repository-code: "https://github.com/Yusei406/tax-salience-purchase-decisions"
+license: MIT
+type: software
+references:
+  - type: article
+    title: "Attention Variation and Welfare: Theory and Evidence from a Tax Salience Experiment"
+    authors:
+      - family-names: "Taubinsky"
+        given-names: "Dmitry"
+      - family-names: "Rees-Jones"
+        given-names: "Alex"
+    year: 2018
+    journal: "The Review of Economic Studies"
+    volume: 85
+    issue: 4
+    start: 2462
+    end: 2496
+    doi: "10.1093/restud/rdx069"

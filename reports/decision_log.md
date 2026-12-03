@@ -1,0 +1,14 @@
+# Analysis decisions
+
+- 2026-12-03: Follow the attached project brief; this is a replication-informed plan, not a preregistered study.
+- Before calculating outcome estimates: retain the specified $1–$14 grid in $0.50 steps and representative totals $2, $5 and $10. All lie below the $15 slider cap; tax rates are nonnegative. Use original p1/p2 for this extension, up1/up2 for paper replication.
+- Bootstrap 5,000 times with seed 20261203, resampling participants within arms and retaining their entire 20-product, two-stage response vector. Use simultaneous bands across all 27 prices and all three arm contrasts, separately for each sample and stage. Do not select a price by significance.
+- Reproduce Table 2 (primary), Table 4 (available expanded), and Appendix Table A9 (BDM pass) at up2 >= 0, 1 and 5. Solve the just-identified linear moment equations analytically, retaining alpha uncertainty in clustered covariance.
+- Do not redistribute third-party raw data, Stata files, articles, or product assets: no express redistribution license was found in the archive README, inventory or variable legend. Supply download instructions and integrity hashes.
+- The released file has zero=missing=0 and positive taxc for every participant. Its 4,223 participants are already screened; do not label the expanded sample a full ITT sample. Paper section 4.1 documents exclusions among tax-quiz passers, but does not fully account for all 105 absent participants by category.
+- After the first extension run: visible zigzags motivated a strict `>` threshold sensitivity alongside the planned `>=` definition. Integer bid bunching can change estimates at exact dollar thresholds. This is a disclosed post-result diagnostic, not a replacement of the primary grid or definition. Bootstrap weights remain paired across definitions.
+- A marital-code contradiction between the legend and Demographics.do is unresolved. Retain `marital_code_1` in basic balance and do not claim it is a married indicator. Do not expand into potentially ambiguous demographic heterogeneity.
+- The paper's 42-cent no-tax stage decline does not match the primary up sample exactly. Check expanded and BDM samples and report the sample dependence explicitly, rather than adjusting data to force agreement.
+- KS p-value conventions differ across software. Implement the documented Stata five-term asymptotic approximation and float32 storage of participant means for the replication diagnostic; preserve a SciPy alternative in the output.
+- Figure 3: reconstruct the four economic relationships as ECDF curves and document tied-value rendering and counterfactual plotting-range differences. Do not claim a pixel-exact Stata graph reproduction.
+- Public Figure 3 curve tables use a fixed $0–$15 grid at $0.05 increments, rather than releasing every distinct individual bid threshold. Counts remain aggregate; the plotting difference is disclosed.

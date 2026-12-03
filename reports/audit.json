@@ -1,0 +1,154 @@
+{
+  "rows": 84460,
+  "columns": 27,
+  "participants": 4223,
+  "products": 20,
+  "duplicate_id_product": 0,
+  "both_stages_complete": true,
+  "participant_attributes_consistent": true,
+  "all_20_products": true,
+  "presentation_orders_are_permutations": {
+    "order": true,
+    "orderb": true
+  },
+  "tau_min": 0.0,
+  "tau_max": 0.3,
+  "stata_variable_labels": {
+    "gender": "Gender",
+    "age": "Age Range",
+    "ethnicity": "Ethnicity",
+    "education": "Education",
+    "id": "",
+    "number": "",
+    "taxsize": "",
+    "taxc": "TaxC",
+    "p1": "",
+    "p2": "",
+    "attention": "Q379",
+    "taxbelief": "Q275_1_TEXT",
+    "answer": "Q386_1_TEXT",
+    "householdsize": "Q286_1_TEXT",
+    "marital": "Q387",
+    "income": "Q287_1_TEXT",
+    "order": "",
+    "orderb": "",
+    "pass": "",
+    "pass2": "",
+    "soph1": "",
+    "soph2": "",
+    "soph3": "",
+    "up1": "",
+    "up2": "",
+    "zero": "",
+    "missing": ""
+  },
+  "stata_value_labels": {},
+  "stata_missing_tags": {
+    "age": {
+      ".": 5200
+    },
+    "attention": {
+      ".": 28220
+    },
+    "taxbelief": {
+      ".": 1000
+    },
+    "answer": {
+      ".": 360
+    },
+    "householdsize": {
+      ".": 3500
+    }
+  },
+  "observed_codes": {
+    "gender": [
+      "",
+      "Female  ",
+      "M",
+      "Male  "
+    ],
+    "education": [
+      "",
+      "Associate's Degree",
+      "Associate's degree  ",
+      "Bachelor's Degree",
+      "Bachelor's degree  ",
+      "Doctorate / PhD  ",
+      "Doctorate/PhD",
+      "High School Graduate",
+      "High School Graduate  ",
+      "Less Than High School",
+      "Less Than High School  ",
+      "Master's Degree",
+      "Masters Degree  ",
+      "None of the above  ",
+      "Some College",
+      "Some College  ",
+      "Some Post Graduate Study",
+      "Some postgraduate study  ",
+      "Trade School",
+      "Trade School  ",
+      "Trade School | Associate's degree  ",
+      "Trade School | Some College  "
+    ],
+    "ethnicity": [
+      "",
+      "-",
+      "American Indian or Alaskan Native",
+      "American Indian or Alaskan Native  ",
+      "Asian Indian",
+      "Asian Indian  ",
+      "Black or African American",
+      "Black or African American  ",
+      "Caucasian",
+      "Caucasian  ",
+      "Chinese",
+      "Chinese  ",
+      "Filipino",
+      "Filipino  ",
+      "Filipino | Other Race  ",
+      "Hispanic",
+      "Hispanic  ",
+      "Japanese  ",
+      "Korean",
+      "Korean  ",
+      "Middle Eastern",
+      "Middle Eastern  ",
+      "Other Asian  ",
+      "Other Race",
+      "Other Race  ",
+      "Prefer not to answer",
+      "Vietnamese",
+      "Vietnamese  "
+    ],
+    "taxsize": [
+      0,
+      1,
+      3
+    ],
+    "pass": [
+      0.0,
+      1.0
+    ],
+    "pass2": [
+      0.0,
+      1.0
+    ],
+    "marital": [
+      1,
+      2,
+      3
+    ],
+    "attention": [
+      1.0,
+      2.0,
+      3.0
+    ],
+    "zero": [
+      0.0
+    ],
+    "missing": [
+      0.0
+    ]
+  }
+}

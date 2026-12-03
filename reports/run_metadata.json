@@ -1,0 +1,37 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "matplotlib": "3.10.8",
+  "config": {
+    "seed": 20261203,
+    "bootstrap_repetitions": 5000,
+    "price_min": 1.0,
+    "price_max": 14.0,
+    "price_step": 0.5,
+    "figure3_price_min": 0.0,
+    "figure3_price_max": 15.0,
+    "figure3_price_step": 0.05,
+    "representative_prices": [
+      2.0,
+      5.0,
+      10.0
+    ],
+    "theta_lower_bounds": [
+      0.0,
+      1.0,
+      5.0
+    ],
+    "samples": [
+      "primary",
+      "expanded",
+      "bdm_pass"
+    ],
+    "confidence_level": 0.95,
+    "archive_sha256": "dcd1511c5aa4ec5bbd7007f55dfa45165fdb123309d73c559f77140ea3caf86a"
+  },
+  "all_published_rounding_checks_pass": true,
+  "stata_executed": false,
+  "seed_note": "Each sample uses seed + its index in configs.samples."
+}

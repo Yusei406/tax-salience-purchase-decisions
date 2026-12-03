@@ -1,0 +1,10 @@
+table,sample,lower_bound,theta_1,theta_1_se,theta_3,theta_3_se,n_rows,difference_p_reported
+2,primary,0,0.261,0.111,0.481,0.045,59960,0.03
+2,primary,1,0.250,0.095,0.475,0.039,58478,0.01
+2,primary,5,0.226,0.094,0.535,0.041,32810,<0.001
+4,expanded,0,0.064,0.108,0.276,0.040,84460,0.03
+4,expanded,1,0.107,0.086,0.292,0.032,82009,0.02
+4,expanded,5,0.146,0.085,0.376,0.033,44918,<0.01
+A9,bdm_pass,0,0.277,0.126,0.524,0.052,46540,not reported
+A9,bdm_pass,1,0.274,0.103,0.513,0.044,45372,not reported
+A9,bdm_pass,5,0.262,0.094,0.595,0.046,25658,not reported
